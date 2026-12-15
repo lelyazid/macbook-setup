@@ -1,0 +1,7 @@
+cask "shottr"
+cask "clipbook"
+cask "rectangle"
+cask "dockdoor"
+cask "claude-code"
+cask "visual-studio-code"
+cask "brave-browser"

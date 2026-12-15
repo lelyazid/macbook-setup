@@ -1,0 +1,23 @@
+{
+  "app": "DockDoor",
+  "appVersion": "1.42.5",
+  "exportedAt": "2026-12-15T19:18:29Z",
+  "formatVersion": 1,
+  "settings": {
+    "enabledTrafficLightButtons": [
+      "toggleFullScreen",
+      "close",
+      "minimize"
+    ],
+    "hideDockDoorProBanner": true,
+    "previewCornerRadius": 8,
+    "previewHeight": 125,
+    "previewWidth": 200,
+    "showMassActionButtons": true,
+    "showWindowTitle": true,
+    "SUAutomaticallyUpdate": false,
+    "SUEnableAutomaticChecks": true,
+    "SUSendProfileInfo": false,
+    "windowTitleVisibility": "alwaysVisible"
+  }
+}

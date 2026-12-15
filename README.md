@@ -1,0 +1,24 @@
+# macbook-setup
+
+MacBook setup script, for personal use.
+
+Installs:
+
+- [Homebrew](https://brew.sh)
+- [Shottr](https://shottr.cc)
+- [ClipBook](https://clipbook.app)
+- [Rectangle](https://rectangleapp.com)
+- [DockDoor](https://dockdoor.net)
+- [Claude Code](https://claude.com/product/claude-code)
+- [VS Code](https://code.visualstudio.com)
+- [Brave](https://brave.com)
+- [ghostty-starship-setup](https://github.com/lelyazid/ghostty-starship-setup) (optional, the script asks first)
+
+```sh
+./setup.sh
+```
+
+After the install:
+
+- **ClipBook**: remove the `Ctrl+V` binding. Claude Code needs `Ctrl+V` to paste images.
+- **DockDoor**: import `dockdoor-settings.json` in Settings > General > Import Settings.

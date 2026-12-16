@@ -1,8 +1,6 @@
 # macbook-setup
 
-Minimal MacBook setup script, for personal use.
-
-Installs:
+Minimal MacBook setup script for personal use. It installs:
 
 - [Homebrew](https://brew.sh)
 - [Shottr](https://shottr.cc)
@@ -14,6 +12,7 @@ Installs:
 - [Brave](https://brave.com)
 - [ghostty-starship-setup](https://github.com/lelyazid/ghostty-starship-setup) (optional, the script asks first)
 
+To install, run:
 ```sh
 ./setup.sh
 ```

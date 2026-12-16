@@ -1,6 +1,6 @@
 # macbook-setup
 
-MacBook setup script, for personal use.
+Minimal MacBook setup script, for personal use.
 
 Installs:
 
@@ -22,3 +22,7 @@ After the install:
 
 - **ClipBook**: remove the `Ctrl+V` binding. Claude Code needs `Ctrl+V` to paste images.
 - **DockDoor**: import `dockdoor-settings.json` in Settings > General > Import Settings.
+
+TODO:
+- [ ] Development tools
+- [ ] Linux support

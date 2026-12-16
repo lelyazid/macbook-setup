@@ -10,6 +10,8 @@ Minimal MacBook setup script for personal use. It installs:
 - [Claude Code](https://claude.com/product/claude-code)
 - [VS Code](https://code.visualstudio.com)
 - [Brave](https://brave.com)
+- [Bun](https://bun.sh)
+- [GitHub CLI](https://cli.github.com)
 - [ghostty-starship-setup](https://github.com/lelyazid/ghostty-starship-setup) (optional, the script asks first)
 
 To install, run:
@@ -23,5 +25,4 @@ After the install:
 - **DockDoor**: import `dockdoor-settings.json` in Settings > General > Import Settings.
 
 TODO:
-- [ ] Development tools
 - [ ] Linux support
